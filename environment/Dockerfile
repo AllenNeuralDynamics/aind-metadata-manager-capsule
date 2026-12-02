@@ -1,4 +1,4 @@
-# hash:sha256:bbb41dd902b4f7b9f75f1debdaa6270572761f4f6d9ddb4a34dc4b84ade10b79
+# hash:sha256:67fc656d498e6ba2e2c6643b538a43d96aedd2d37a0fe707487c62b1aaaddfa1
 ARG REGISTRY_HOST
 FROM $REGISTRY_HOST/codeocean/mambaforge3:24.5.0-0-python3.12.4-ubuntu22.04
 
@@ -11,4 +11,4 @@ RUN --mount=type=secret,id=git-access-token \
     pip install -U --no-cache-dir \
     log-schema==0.2.10.dev1 \
     watchtower==3.4.0 \
-    -e git+https://github.com/AllenNeuralDynamics/aind-metadata-manager.git@v0.3.5#egg=aind-metadata-manager
+    -e git+https://github.com/AllenNeuralDynamics/aind-metadata-manager.git@v0.3.6#egg=aind-metadata-manager
